@@ -1,0 +1,12 @@
+# Cashback que Espera
+
+> Mapa de documentação do cashback-que-espera para agentes e pessoas: comece pelo README e pelos vereditos de especialistas.
+
+- [README.md](https://github.com/ManoelVictorD/cashback-que-espera/blob/main/README.md): visão geral, uso e exemplo executável
+- [docs/API.md](https://github.com/ManoelVictorD/cashback-que-espera/blob/main/docs/API.md): contrato da API multi-tenant
+- [docs/ESPECIALISTAS.md](https://github.com/ManoelVictorD/cashback-que-espera/blob/main/docs/ESPECIALISTAS.md): vereditos com evidência
+- [docs/MATRIZ-TESTES.md](https://github.com/ManoelVictorD/cashback-que-espera/blob/main/docs/MATRIZ-TESTES.md): matriz de testes por camada
+- [docs/DESIGN.md](https://github.com/ManoelVictorD/cashback-que-espera/blob/main/docs/DESIGN.md): identidade etiqueta de gôndola
+- [SECURITY.md](https://github.com/ManoelVictorD/cashback-que-espera/blob/main/SECURITY.md): política de segurança
+- [PRIVACY.md](https://github.com/ManoelVictorD/cashback-que-espera/blob/main/PRIVACY.md): privacidade
+- [Repositório](https://github.com/ManoelVictorD/cashback-que-espera): código, testes e workflows do CI

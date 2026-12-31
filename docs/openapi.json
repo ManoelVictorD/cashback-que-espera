@@ -1,0 +1,58 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Cashback que Espera",
+    "version": "1.0.0",
+    "description": "Conferência de campanha de cashback ligado ao CadÚnico, validade a partir de março de 2027 (CNN Brasil, 28/12/2026)."
+  },
+  "paths": {
+    "/api/saude": {
+      "get": {
+        "summary": "Saúde do serviço",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/calendario": {
+      "get": {
+        "summary": "Fonte e frentes",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/preparacao": {
+      "get": {
+        "summary": "Avaliação e preparação",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/tarefas": {
+      "get": {
+        "summary": "Tarefas",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "summary": "Criar tarefa",
+        "responses": {
+          "201": {
+            "description": "Criada"
+          }
+        }
+      }
+    }
+  }
+}

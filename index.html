@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cashback que Espera: a promessa certa, na data certa</title>
+<meta name="description" content="SaaS para o varejo conferir campanha de cashback ligado ao CadÚnico: validade a partir de março de 2027, peça bloqueada quando promete devolução em janeiro, texto corrigido e preparação por canal. Fonte CNN Brasil, 28/12/2026.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14532d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cashback que Espera: a promessa certa, na data certa">
+<meta property="og:description" content="Confira a peça antes de publicar: cashback ligado ao CadÚnico só vale para compras a partir de março de 2027.">
+<meta property="og:url" content="https://manoelvictord.github.io/cashback-que-espera/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Cashback que Espera","url":"https://manoelvictord.github.io/cashback-que-espera/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"pt-BR","description":"Conferência de campanha de cashback ligado ao CadÚnico com validade a partir de março de 2027.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}
+</script>
+<link rel="manifest" href="public/manifest.webmanifest">
+<link rel="icon" href="public/icons/icon-192.png">
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<a class="pular" href="#conteúdo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-inner">
+    <p class="coord">Etiqueta de gôndola · varejo e CadÚnico · dezembro de 2026</p>
+    <h1>Cashback <span>que espera</span></h1>
+    <p class="subtitulo">O cashback ligado ao CadÚnico só vale para compras a partir de março de 2027. Quem promete devolução em janeiro cria expectativa errada e retrabalho de cadastro e comunicação. Confira a peça aqui antes de ela ir para a gôndola, a página ou a mensagem.</p>
+    <p class="aviso-lei" role="note"><strong>Validade a partir de março de 2027.</strong> Fonte: CNN Brasil, 28/12/2026. Percentual não consta do recorte: nenhum número de benefício é anunciado sem conferir a regra oficial.</p>
+    <p class="contagem" id="contagem">Contagem para março de 2027</p>
+  </div>
+</header>
+<main id="conteúdo" class="grade">
+  <aside class="calendario" aria-labelledby="fonte-titulo">
+    <section class="fonte">
+      <h2 id="fonte-titulo">Fonte, data e limite</h2>
+      <p id="fonte-texto">Cashback ligado ao CadÚnico com validade a partir de março de 2027. Fonte: CNN Brasil, 28/12/2026.</p>
+    </section>
+    <section aria-labelledby="alerta-titulo">
+      <h2 id="alerta-titulo">Alerta de calendário</h2>
+      <div id="alertas-calendario" aria-live="polite"><p class="alerta">Até março de 2027, nenhuma peça pode prometer devolução para compra anterior.</p></div>
+    </section>
+    <section class="meses" aria-labelledby="meses-titulo">
+      <h2 id="meses-titulo">O calendário da promessa</h2>
+      <svg class="linha-tempo" viewBox="0 0 300 64" role="img" aria-label="Linha do tempo: janeiro bloqueado, fevereiro preparo, março validade">
+        <line x1="20" y1="32" x2="280" y2="32" stroke="#14532d" stroke-width="4"/>
+        <circle cx="50" cy="32" r="16" fill="#b23c0a"/><text x="50" y="38" text-anchor="middle" fill="#fffdf6" font-weight="bold">JAN</text>
+        <circle cx="150" cy="32" r="16" fill="#f7c948"/><text x="150" y="38" text-anchor="middle" fill="#21301f" font-weight="bold">FEV</text>
+        <circle cx="250" cy="32" r="16" fill="#14532d"/><text x="250" y="38" text-anchor="middle" fill="#fffdf6" font-weight="bold">MAR</text>
+      </svg>
+      <ol class="trilho-meses">
+        <li class="mes mes-bloqueado"><strong>Janeiro de 2027</strong><span>Prometer devolução aqui bloqueia a peça.</span></li>
+        <li class="mes mes-preparo"><strong>Fevereiro de 2027</strong><span>Preparar cadastro, equipe e texto, sem promessa antecipada.</span></li>
+        <li class="mes mes-vale"><strong>Março de 2027</strong><span>A validade começa para compras a partir deste mês.</span></li>
+      </ol>
+    </section>
+  </aside>
+  <div class="mapa">
+    <section aria-labelledby="perfil-titulo" class="painel">
+      <h2 id="perfil-titulo">Confira a sua peça</h2>
+      <form id="form-perfil">
+        <div class="duas-colunas">
+          <label>Data da compra anunciada
+            <input id="data-compra" type="date" value="2027-01-10" required>
+          </label>
+          <label>Canal da peça
+            <select id="canal"><option value="loja-fisica">Loja física (cartaz e gôndola)</option><option value="ecommerce">E-commerce e aplicativo</option><option value="redes-sociais">Redes sociais e mensagens</option><option value="encarte">Encarte e mídia impressa</option></select>
+          </label>
+          <label>Público da peça
+            <select id="publico"><option value="cadunico">Pessoas inscritas no CadÚnico</option><option value="geral">Público geral, sem recorte</option><option value="indefinido">Público ainda não definido</option></select>
+          </label>
+          <label class="caixa"><input type="checkbox" id="promete" checked> A peça promete cashback ou devolução</label>
+        </div>
+        <label>Texto da peça
+          <textarea id="texto-peca" rows="3" maxlength="600">Compre em janeiro e receba cashback de volta na hora!</textarea>
+        </label>
+        <button type="submit" class="botao botao-forte">Conferir a etiqueta</button>
+        <p class="estado" id="estado-perfil" role="status">Campanha avaliada: bloqueada. Validade a partir de março de 2027, fonte CNN Brasil de 28/12/2026.</p>
+      </form>
+    </section>
+    <section aria-labelledby="resultado-titulo" class="painel">
+      <h2 id="resultado-titulo">O veredito</h2>
+      <p class="carregando" id="carregando-obrigacoes" role="status" hidden>Conferindo a peça contra a fonte registrada...</p>
+      <div id="veredito" aria-live="polite"><article class="etiqueta etiqueta-bloqueada"><p class="etiqueta-kicker">Veredito da etiqueta</p><h3>Peça bloqueada</h3><p class="etiqueta-nota">A data da compra é anterior a março de 2027, quando a validade começa.</p></article></div>
+    </section>
+
+    <section aria-labelledby="exemplos-titulo" class="painel exemplos">
+      <h2 id="exemplos-titulo">Exemplos para testar na hora</h2>
+      <p class="explica">Toque em um exemplo e veja o veredito mudar sem digitar nada.</p>
+      <div class="acoes">
+        <button type="button" class="botao exemplo" data-data="2027-01-10" data-texto="Compre em janeiro e receba cashback de volta na hora!">Cartaz de janeiro</button>
+        <button type="button" class="botao exemplo" data-data="2027-03-05" data-texto="Cashback para pessoas inscritas no CadÚnico, válido para compras a partir de março de 2027.">Peça de março</button>
+        <button type="button" class="botao exemplo" data-data="2027-03-05" data-texto="20% de cashback para todo mundo, aproveite!">Percentual sem fonte</button>
+      </div>
+    </section>
+    <section aria-labelledby="obrigacoes-titulo" class="painel">
+      <h2 id="obrigacoes-titulo">Preparação até março</h2>
+      <p class="explica">Preparação de campanha, não promessa ao consumidor: corrigir a peça, preparar cadastro e equipe e só ligar a campanha na data certa.</p>
+      <div class="resumo" id="resumo" aria-live="polite"><p>6 frentes de preparação.</p></div>
+      <div class="tabela-rolagem">
+        <table>
+          <caption>Frentes de preparação ordenadas por prazo, com responsável sugerido e ação.</caption>
+          <thead><tr><th scope="col">Frente</th><th scope="col">Relevância</th><th scope="col">Prazo</th><th scope="col">Responsável</th><th scope="col">Ação</th><th scope="col">Tarefa</th></tr></thead>
+          <tbody id="corpo-obrigacoes"></tbody>
+        </table>
+      </div>
+      <p class="vazio" id="vazio-obrigacoes" hidden>Nenhuma frente derivada ainda. Confira a peça acima.</p>
+      <div class="acoes">
+        <button type="button" class="botao" id="exportar-csv">Exportar CSV</button>
+        <button type="button" class="botao" id="exportar-json">Exportar prova em JSON</button>
+      </div>
+    </section>
+    <section aria-labelledby="tarefas-titulo" class="painel">
+      <h2 id="tarefas-titulo">Tarefas da loja de demonstração</h2>
+      <p class="explica">Na demonstração pública as tarefas ficam neste navegador, sem dado real. No servidor multi-tenant elas vivem isoladas por empresa, com papéis e trilha encadeada por hash.</p>
+      <div id="alertas" aria-live="polite"></div>
+      <ul class="tarefas" id="lista-tarefas"></ul>
+      <p class="vazio" id="vazio-tarefas">Nenhuma tarefa ainda. Transforme uma frente acima em tarefa.</p>
+      <form id="form-tarefa">
+        <label>Título da tarefa <input id="tarefa-título" required minlength="4" maxlength="180" placeholder="Ex.: corrigir o cartaz de janeiro" aria-describedby="estado-tarefa"></label>
+        <label>Prazo <input id="tarefa-prazo" type="date" required value="2027-01-15" aria-describedby="estado-tarefa"></label>
+        <label>Responsável <input id="tarefa-responsável" maxlength="80" placeholder="Nome ou área"></label>
+        <button type="submit" class="botao botao-forte">Adicionar tarefa</button>
+        <p class="estado" id="estado-tarefa" role="status"></p>
+      </form>
+    </section>
+    <section aria-labelledby="trilha-titulo" class="painel">
+      <h2 id="trilha-titulo">Trilha de prova</h2>
+      <ol class="trilha" id="lista-trilha"></ol>
+      <p class="vazio" id="vazio-trilha" hidden>A trilha nasce com a primeira ação registrada.</p>
+    </section>
+  </div>
+</main>
+<footer class="rodape">
+  <p>Cashback que Espera, código aberto MIT. Ferramenta de conferência de campanha: não é canal oficial do benefício, não cadastra ninguém e não promete valor. Confira a regra oficial antes de anunciar.</p>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
