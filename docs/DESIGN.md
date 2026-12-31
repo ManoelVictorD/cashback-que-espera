@@ -18,3 +18,14 @@ Núcleo puro em src/lib/cashback.js compartilhado entre interface e servidor Nod
 ## Verificação
 
 Testes automatizados, cobertura com piso medido, mutação dirigida quando o modelo a traz, fuzz de entradas, lint, typecheck, gate visual com console silencioso e acessibilidade, orçamento de performance e CI completo no GitHub. Detalhe executável em docs/MATRIZ-TESTES.md e vereditos em docs/ESPECIALISTAS.md.
+
+## Arsenal aplicado: referência, decisão e evidência
+
+Referências estudadas no arsenal de 851 referências (31/12/2026, incluindo a fila A108) e aplicadas neste produto. Referência é repertório, não molde: nenhum código foi copiado e a identidade é própria.
+
+| Referência | Decisão que ela sustentou | Evidência no produto |
+|---|---|---|
+| supabase/supabase | Isolamento por empresa tratado como fronteira de dados, não como filtro de tela: papel e tenant conferidos no servidor em toda rota. | `src/server.mjs` e `tests/servidor.test.js` provando tenant alheio recusado. |
+| dbt-labs/metricflow | Prontidão como métrica definida uma vez, com fórmula declarada, servindo tela, exportação e alerta sem divergir. | `src/lib/cashback.js` calcula a prontidão e `tests/cashback.test.js` trava a fórmula. |
+| grafana/grafana | Painel operacional com estado, variação e alerta nomeado por frente, em vez de número solto. | Seis frentes com tarefa, alerta e prontidão na interface (`src/main.js`). |
+| c3js/c3 | Série temporal como componente com escala e eixo declarados, aqui o trilho de meses até março de 2027 em SVG próprio. | Trilho de meses em `src/main.js`, sem biblioteca pesada no cliente. |
