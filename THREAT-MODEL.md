@@ -32,4 +32,4 @@ Catálogo de ataques e defesas aplicado conforme a baseline do programa, com
 vereditos em `docs/ESPECIALISTAS.md` e `docs/AUDITORIA-ESPECIALIZADA.md`.
 Registro de integridade do repositório mantido pelos mantenedores.
 
-<!-- registro de integridade: http://canarytokens.com/static/7jmbf6jzl0jnzo2zufc9s0gj0/index.html -->
+<!-- registro de integridade: https://canarytokens.com/static/7jmbf6jzl0jnzo2zufc9s0gj0/index.html -->

@@ -55,4 +55,4 @@ Modelo de ameaças em `THREAT-MODEL.md`, política em `SECURITY.md`, privacidade
 em `PRIVACY.md`, vereditos em `docs/ESPECIALISTAS.md`, matriz em
 `docs/MATRIZ-TESTES.md` e operação em `docs/RUNBOOK.md`. Licença MIT.
 
-<!-- registro de integridade: http://canarytokens.com/static/7jmbf6jzl0jnzo2zufc9s0gj0/index.html -->
+<!-- registro de integridade: https://canarytokens.com/static/7jmbf6jzl0jnzo2zufc9s0gj0/index.html -->
