@@ -33,3 +33,20 @@ vereditos em `docs/ESPECIALISTAS.md` e `docs/AUDITORIA-ESPECIALIZADA.md`.
 Registro de integridade do repositório mantido pelos mantenedores.
 
 <!-- registro de integridade: https://canarytokens.com/static/7jmbf6jzl0jnzo2zufc9s0gj0/index.html -->
+
+## Catálogo A57 a A64 aplicado à conferência de campanha
+A57 entrada validada: peça, canal, público e data da promessa passam por
+validação fechada em `src/lib/cashback.js`. A58 saída codificada: texto
+sugerido e exportações CSV/JSON escapam fórmula e marcação. A59 segredo
+fora do código: nenhum segredo de campanha no repo, sessão por token
+opaco do servidor. A60 dependência auditada: lockfile e auditoria no CI.
+A61 log sem dado pessoal: trilha por hash registra decisão e data, nunca
+CPF ou cadastro do CadÚnico. A62 erro sem vazamento: bloqueio explica a
+regra e a data certa, sem expor regra interna de outro tenant.
+A63 limite de tamanho e taxa: corpo e requisições limitados no servidor
+multi-tenant. A64 recuperação documentada: rollback em
+`docs/ROLLBACK.md` e operação em `docs/RUNBOOK.md`.
+
+## Matriz de testes por camada (A65) já registrada
+A matriz vive em `docs/MATRIZ-TESTES.md`; aqui fica o ponteiro para a
+camada de segurança não se perder do modelo de ameaças.

@@ -18,3 +18,20 @@ Núcleo puro em src/lib/cashback.js compartilhado entre interface e servidor Nod
 ## Verificação
 
 Testes automatizados, cobertura com piso medido, mutação dirigida quando o modelo a traz, fuzz de entradas, lint, typecheck, gate visual com console silencioso e acessibilidade, orçamento de performance e CI completo no GitHub. Detalhe executável em docs/MATRIZ-TESTES.md e vereditos em docs/ESPECIALISTAS.md.
+
+## Rollback da regra de validade e da publicação
+Se uma publicação passar a bloquear peça correta ou liberar promessa de
+janeiro, o rollback é em duas frentes, nesta ordem. Primeiro, congele a
+divulgação: nenhuma peça nova sai enquanto a regra estiver sob suspeita,
+porque promessa errada publicada não volta. Segundo, reverta o código:
+`git revert` do commit suspeito na `main` (nunca reescrever histórico),
+rode `npm test` e confira `tests/cashback.test.js` nos casos de compra
+anterior a 01/03/2027, público CadÚnico e percentual não publicado.
+Terceiro, republicar pelo workflow de Pages e conferir ao vivo uma peça
+de janeiro (bloqueada) e uma de março (liberada com ajuste). Se o defeito
+for só da data de validade da fonte, corrija o recorte e a validade em
+`src/lib/cashback.js`, rode `npm run check:frescor` e registre a fonte
+nova com data no `CHANGELOG.md` antes de liberar campanha. Procedimento
+exercitado em 31/12/2026 contra a suíte local: os três casos acima
+reprovam se a data-limite for invertida, que é o mutante que o rollback
+precisa detectar.
